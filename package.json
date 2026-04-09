@@ -1,0 +1,25 @@
+{
+  "name": "backend-express-generator",
+  "version": "1.0.0",
+  "description": "A production-ready Node.js CLI tool that scaffolds a professional Express.js + MongoDB boilerplate.",
+  "type": "module",
+  "main": "bin/cli.js",
+  "bin": {
+    "backend-express-generator": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "express",
+    "scaffold",
+    "boilerplate",
+    "cli",
+    "api",
+    "mongoose",
+    "zod",
+    "winston"
+  ],
+  "author": "codespire technologies - SN",
+  "license": "MIT"
+}
